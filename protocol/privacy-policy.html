@@ -3,78 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy</title>
+  <title>Privacy Policy — Realens (AI Image Detector)</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.85rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid rgba(128,128,128,0.25); padding-bottom: 0.35rem; }
+    .meta { opacity: 0.72; font-size: 0.92rem; margin-bottom: 1.5rem; }
+    ul { padding-left: 1.3rem; }
+    li { margin-bottom: 0.5rem; }
+  </style>
 </head>
 <body>
   <main>
     <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: 2026-12-22 &middot; Application: Realens (AI Image Detector) &middot; Bundle ID: <code>ai.free.AIImageDetector</code></p>
 
-    <p>This privacy policy applies to the AI Image Detector - Detect AI Image app (hereby referred to as "Application") for mobile devices that was created by Team AI Image Detector (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".</p>
+    <p>This Privacy Policy explains how Team AI Image Detector ("Service Provider", "we", "our", or "us") handles information when you use the <strong>Realens (AI Image Detector)</strong> mobile application (the "Application"). Realens is provided as a freemium utility service on an "AS IS" basis.</p>
 
-    <h2>Information Collection and Use</h2>
+    <h2>1. Explicit Consent Before Cloud AI Image Processing</h2>
 
-    <p>The Application collects information when you download and use it. This information may include information such as</p>
+    <p>Before your first image is transmitted to our detection API and third-party AI analysis processor, the Application presents a clear, one-time explicit consent prompt describing what data is sent, who processes it, and how it is handled. You may withdraw your consent at any time in <strong>Settings &rarr; Cloud AI Image Analysis</strong>; if consent is disabled, the Application will not upload images until you explicitly grant consent again.</p>
 
-    <ul>
-      <li>Your device's Internet Protocol address (e.g. IP address)</li>
-      <li>The pages of the Application that you visit, the time and date of your visit, the time spent on those pages</li>
-      <li>The time spent on the Application</li>
-      <li>The operating system you use on your mobile device</li>
-    </ul>
+    <p><strong>User-Initiated Uploads Only:</strong> Images are never uploaded automatically on app launch, onboarding, history browsing, or settings screens. An image is transmitted only when you explicitly initiate a scan by choosing an image via the system photo picker (which grants access solely to the chosen item without scanning your library), pasting an HTTP/HTTPS image link and tapping Analyze (the image is downloaded on your device first; our servers do not fetch arbitrary remote URLs), or choosing to re-analyze an image.</p>
 
-    <p>The Application does not gather precise information about the location of your mobile device.</p>
+    <h2>2. Image Processing, Zero Server Persistence &amp; Embedded Metadata</h2>
 
-    <p>The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.</p>
+    <p>When you start a detection, the Application prepares an upload payload in JPEG, PNG, or WebP format up to <strong>4 MiB (4,194,304 bytes)</strong>. Valid JPEG, PNG, or WebP files within 4 MiB are sent as-is; other formats (such as HEIC, HEIF, or AVIF) or larger images are decoded and re-encoded on your device before transmission over encrypted HTTPS.</p>
 
-    <p>For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.</p>
-
-    <h2>Third Party Access</h2>
-
-    <p>Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.</p>
-
-    <p>The Service Provider may disclose User Provided and Automatically Collected Information:</p>
+    <p>Our detection API (hosted on Amazon Web Services) holds uploaded image bytes <strong>transiently in server memory</strong> only for the duration of the active request and forwards the payload over HTTPS to our third-party AI image detection processor, <strong>Sightengine (Kozelo SAS)</strong> (<code>genai</code> model), solely to return an AI-generation likelihood score. Our service does not persistently store uploaded images or detection results in databases, object storage (such as S3), or log files, and:</p>
 
     <ul>
-      <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
-      <li>when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;</li>
-      <li>with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.</li>
+      <li><strong>Does not</strong> call Sightengine's Feedback API or submit your images to train AI models;</li>
+      <li><strong>Does not</strong> perform facial recognition, biometric identification, or personal identity profiling;</li>
+      <li><strong>Does not</strong> parse, extract, index, or log embedded EXIF/GPS/camera metadata.</li>
     </ul>
 
-    <h2>Opt-Out Rights</h2>
+    <p><strong>Device Location vs. Embedded Photo Metadata:</strong> The Application never requests iOS location permissions or accesses your device's GPS sensor. However, if you submit an original JPEG, PNG, or WebP file within 4 MiB without re-encoding, any metadata already embedded in that file (such as EXIF GPS coordinates, capture timestamp, or camera model) travels transiently inside the file payload during analysis. If you prefer not to transmit embedded file metadata, remove location or EXIF tags from the image before submitting it.</p>
 
-    <p>You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.</p>
+    <p><strong>Probabilistic Nature of Results:</strong> Detection percentages returned by Realens are probabilistic signals designed to assist human judgment, not absolute forensic or legal proof of authenticity or authorship.</p>
 
-    <h2>Data Retention Policy</h2>
+    <h2>3. On-Device Storage &amp; Anonymous Support Identifier</h2>
 
-    <p>The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a> and they will respond in a reasonable time.</p>
+    <ul>
+      <li><strong>Local Detection History:</strong> Completed detections (the result summary and normalized image thumbnail/snapshot) are stored locally inside the Application's private sandbox on your device so you can review or share them later. Failed or canceled scans are not saved. You can delete individual records or uninstall the Application at any time to remove all local history data.</li>
+      <li><strong>Photo Library Save Permission:</strong> If you choose "Save Image" from the system Share Sheet to save a privacy-sanitized share card, iOS requests add-only photo library permission solely to save that card.</li>
+      <li><strong>Anonymous User / Support ID:</strong> The Application generates a random, non-personally-identifiable local identifier (e.g., <code>RLN-XXXX-XXXX</code>) stored on your device. You may optionally view, copy, or include it together with basic device diagnostics (app version, plan status, iOS version, language, and region) when emailing customer support.</li>
+    </ul>
 
-    <h2>Data Collection Policy</h2>
+    <h2>4. Technical Diagnostics, Subscriptions &amp; Advertising</h2>
 
-    <p>We do not collect any sort of data of our client to us. Any image you provide we are ensuring that we don't store these images. we only scan the image to find any touch of stable diffusion to detect if it's AI generated. Specially, we don't detect whether it's your face or a scenario or any other object. Our image processing algorithm just detects whether it's AI generated or not. Again we are confirming that we do not collect any sort of data from our end users, neither we share data with any kind of third parties.</p>
+    <p>To operate the service reliably, enforce rate limits, manage subscriptions, and support the free tier, limited technical data is processed:</p>
 
-    <h2>Children</h2>
+    <ul>
+      <li><strong>Sanitized Server Operational Logs (AWS):</strong> Our API Gateway and Lambda functions record minimal, sanitized operational metadata (request ID, route, HTTP status code, latency, payload size, MIME type, and upstream status) and exclude raw image bytes, EXIF metadata, full authentication tokens, signatures, and secrets. Production operational logs are retained for up to 90 days (30 days in non-production environments) for security, abuse prevention, and reliability troubleshooting.</li>
+      <li><strong>Native In-App Subscriptions (Apple App Store / StoreKit 2):</strong> Subscription purchases, renewals, billing, and entitlement restoration are handled directly by Apple via native StoreKit 2 without third-party subscription proxy SDKs. We do not receive your payment card details or Apple ID password.</li>
+      <li><strong>Remote Configuration Delivery (AWS):</strong> The Application periodically fetches non-personal remote configuration JSON (feature availability, paywall presentation rules, daily free scan limits, and service notices) over HTTPS and caches it locally on your device.</li>
+      <li><strong>Diagnostics &amp; Analytics (Google Firebase):</strong> Aggregated app usage and crash/diagnostic signals may be processed via Google Firebase where enabled to improve app stability and performance.</li>
+      <li><strong>Advertising &amp; Consent (Google AdMob &amp; Google UMP / Apple ATT):</strong> In the free tier, the Application displays ads via Google AdMob. In the EEA, UK, and Switzerland, consent is collected via Google's User Messaging Platform (UMP) before requesting personalized advertising or Apple's App Tracking Transparency (ATT) permission. If you decline consent or tracking, the Application does not request ATT and serves non-personalized ads only. Where applicable in your region, you can update your ad privacy choices anytime in <strong>Settings &rarr; About &rarr; Ad Privacy Options</strong>.</li>
+    </ul>
 
-    <p>The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.</p>
+    <h2>5. Third-Party Service Providers</h2>
 
-    <p>The Service Provider does not knowingly collect personally identifiable information from children. The Service Provider encourages all children to never submit any personally identifiable information through the Application and/or Services. The Service Provider encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to the Service Provider through the Application and/or Services, please contact the Service Provider (<a href="mailto:aiimagedetector@gmail.com">aiimagedetector@gmail.com</a>) so that they will be able to take the necessary actions. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).</p>
+    <p>We share only the minimum data necessary with the following independent infrastructure and service providers, each operating under its own privacy terms:</p>
 
-    <h2>Security</h2>
+    <ul>
+      <li><strong>Sightengine (Kozelo SAS)</strong> — Third-party AI image detection processor (<code>genai</code> model). Sightengine's published documentation states that media submitted to its Analysis APIs is used solely to return analysis results, is not used to train models (outside voluntary Feedback API submissions, which we do not use), and is deleted after processing unless retention is requested or legally required. See Sightengine's <a href="https://sightengine.com/policies/privacy">Privacy Policy</a> and <a href="https://sightengine.com/policies/dpa">Data Processing Addendum</a>.</li>
+      <li><strong>Amazon Web Services (AWS)</strong> — Cloud API hosting, transient memory-only request forwarding, remote configuration delivery, and sanitized operational logging.</li>
+      <li><strong>Apple Inc. (App Store / StoreKit 2)</strong> — App distribution, in-app subscription billing, and entitlement verification.</li>
+      <li><strong>Google LLC (Firebase, AdMob &amp; UMP)</strong> — Diagnostics/analytics and free-tier advertising delivery and consent management. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</li>
+    </ul>
 
-    <p>The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.</p>
+    <p>We may also disclose information if required to comply with applicable law, court order, or valid legal process, or when reasonably necessary to protect our rights, user safety, or prevent fraud and abuse.</p>
 
-    <h2>Changes</h2>
+    <h2>6. Your Rights &amp; Choices</h2>
 
-    <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p>
+    <ul>
+      <li><strong>Withdraw Cloud AI Consent:</strong> Toggle off <em>Cloud AI Image Analysis</em> in Settings at any time.</li>
+      <li><strong>Delete Local Data:</strong> Delete history records inside the History tab or uninstall the Application.</li>
+      <li><strong>Manage Ad Privacy &amp; Tracking:</strong> Update consent in <em>Settings &rarr; About &rarr; Ad Privacy Options</em> (where applicable) and manage system tracking in iOS <em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>.</li>
+      <li><strong>Privacy Inquiries:</strong> Contact <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a> for any privacy questions or requests.</li>
+    </ul>
 
-    <p>This privacy policy is effective as of 2026-06-03</p>
+    <h2>7. Children's Privacy</h2>
 
-    <h2>Your Consent</h2>
+    <p>The Application is not directed to children under the age of 13, and we do not knowingly collect personally identifiable information from children under 13 (or under 16 where required for digital consent in your jurisdiction). If you believe a child has submitted personal information, please email <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a> so we can promptly address it.</p>
 
-    <p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.</p>
+    <h2>8. Security &amp; Policy Updates</h2>
 
-    <h2>Contact Us</h2>
+    <p>We protect data in transit using encrypted HTTPS/TLS, short-lived signed authentication tokens, rate limiting, and sanitized logging. However, no method of electronic transmission is completely risk-free. We may update this Privacy Policy from time to time; the latest version and effective date will always be posted on this page.</p>
 
-    <p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a></p>
+    <h2>9. Contact Us</h2>
+
+    <p>If you have any questions about this Privacy Policy or our data practices, please contact us at <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a>.</p>
   </main>
 </body>
 </html>
