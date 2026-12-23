@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Realens (AI Image Detector)</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.85rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid rgba(128,128,128,0.25); padding-bottom: 0.35rem; }
+    h3 { font-size: 1.05rem; margin-top: 1.35rem; margin-bottom: 0.35rem; }
+    .meta { opacity: 0.72; font-size: 0.92rem; margin-bottom: 1.5rem; }
+    .callout { border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 16px 18px; background: rgba(128,128,128,0.06); margin: 1.25rem 0; }
+    .callout p { margin: 0.35rem 0; }
+    ul { padding-left: 1.3rem; }
+    li { margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Realens Support</h1>
+    <p class="meta">Updated: 2026-12-23 &middot; Application: Realens (AI Image Detector) &middot; Bundle ID: <code>ai.free.AIImageDetector</code></p>
+
+    <p><strong>Realens (AI Image Detector)</strong> is an iOS and iPadOS utility that helps you estimate the likelihood that an image was generated or manipulated by AI. You can inspect photos selected from your library or analyze a direct HTTP/HTTPS image link, review completed scans locally on your device, and export EXIF-stripped detection result share cards.</p>
+
+    <h2>1. Contact Customer Support</h2>
+
+    <div class="callout">
+      <p><strong>Official Support Email:</strong> <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a></p>
+      <p><strong>Faster Troubleshooting Tip:</strong> In the app, open <strong>Settings &rarr; Contact Us</strong> to send a pre-filled diagnostic email (or copy the diagnostic summary if Apple Mail is not configured). You can also open <strong>Settings &rarr; About</strong> and tap <strong>User ID</strong> to copy your anonymous Support ID (e.g., <code>RLN-XXXX-XXXX</code>) and include it with your app version and iOS version.</p>
+    </div>
+
+    <p>We review all support inquiries and typically respond within 1&ndash;2 business days.</p>
+
+    <h2>2. Frequently Asked Questions (FAQ)</h2>
+
+    <h3>1. How do I manage or cancel my App Store subscription, or request a refund?</h3>
+    <p>All <strong>Realens Pro</strong> subscriptions (Weekly and Annual plans) are billed and managed directly through your Apple Account via the App Store:</p>
+    <ul>
+      <li><strong>Manage or Cancel:</strong> Open iOS <strong>Settings &rarr; Apple Account (Apple ID) &rarr; Subscriptions &rarr; Realens</strong> and turn off auto-renew at least <strong>24 hours before the end of the current billing period</strong>. Uninstalling the app does not cancel an active subscription.</li>
+      <li><strong>Refund Requests:</strong> Because Apple processes all App Store transactions directly, refund requests must be submitted to Apple at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</li>
+    </ul>
+
+    <h3>2. How do I withdraw or re-enable Cloud AI Image Analysis consent?</h3>
+    <p>In accordance with Apple App Store Guideline 5.1.1(i), Realens asks for your explicit one-time consent before transmitting any image to our cloud detection API and third-party AI analysis processor (Sightengine). You can withdraw or re-enable this permission at any time in <strong>Settings &rarr; Cloud AI Image Analysis</strong>. When turned off, Realens blocks all cloud image uploads until you explicitly grant consent again.</p>
+
+    <h3>3. Why is the detection score a probabilistic reference rather than definitive proof?</h3>
+    <p>AI image detection evaluates statistical visual patterns to estimate AI-generation likelihood. Factors such as heavy compression, cropping, color filters, resizing, or newer generative models can influence scores. Detection percentages and labels in Realens are <strong>probabilistic reference signals</strong> intended solely to assist human judgment&mdash;they are never absolute forensic, legal, academic, or journalistic proof of authenticity or authorship.</p>
+
+    <h3>4. Are my uploaded images stored on your servers?</h3>
+    <p>No. Images are uploaded only when you explicitly initiate a scan (up to <strong>4 MiB</strong> in JPEG, PNG, or WebP format over encrypted HTTPS). Our detection service on Amazon Web Services holds image bytes <strong>transiently in server memory</strong> solely to forward them to Sightengine (<code>genai</code> model) and return the detection score. Our servers <strong>do not persistently store</strong> uploaded images or detection results in databases, object storage (such as S3), or server logs, and never submit your images to train AI models. Completed scan history is saved locally inside the app's private sandbox on your device (deletable anytime), and saving a result share card strips embedded EXIF metadata.</p>
+
+    <h3>5. How do I restore my Realens Pro purchase on a new or reinstalled device?</h3>
+    <p>Ensure your device is signed in to the same <strong>Apple Account (Apple ID)</strong> used for the original purchase, open Realens, and tap <strong>Settings &rarr; Restore Purchases</strong> (or tap <strong>Restore Purchases</strong> on the Realens Pro upgrade screen) to resynchronize your entitlement via StoreKit.</p>
+
+    <h2>3. Legal &amp; Policy Documents</h2>
+
+    <ul>
+      <li><a href="https://freesummerai.github.io/AIDetector/protocol/privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="https://freesummerai.github.io/AIDetector/protocol/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+      <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Licensed Application End User License Agreement (Standard EULA)</a></li>
+    </ul>
+  </main>
+</body>
+</html>
