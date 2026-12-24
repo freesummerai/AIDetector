@@ -43,12 +43,12 @@
 
     <p><strong>Probabilistic Nature of Results:</strong> Detection percentages returned by Realens are probabilistic signals designed to assist human judgment, not absolute forensic or legal proof of authenticity or authorship.</p>
 
-    <h2>3. On-Device Storage &amp; Anonymous Support Identifier</h2>
+    <h2>3. On-Device Storage &amp; Anonymous User Identifier</h2>
 
     <ul>
       <li><strong>Local Detection History:</strong> Completed detections (the result summary and normalized image thumbnail/snapshot) are stored locally inside the Application's private sandbox on your device so you can review or share them later. Failed or canceled scans are not saved. You can delete individual records or uninstall the Application at any time to remove all local history data.</li>
       <li><strong>Photo Library Save Permission:</strong> If you choose "Save Image" from the system Share Sheet to save an EXIF-stripped detection result share card (including the selected image preview and score summary), iOS requests add-only photo library permission solely to save that card.</li>
-      <li><strong>Anonymous User / Support ID:</strong> The Application generates a random, non-personally-identifiable local identifier (e.g., <code>RLN-XXXX-XXXX</code>) stored on your device. You may optionally view, copy, or include it together with basic device diagnostics (app version, plan status, iOS version, language, and region) when emailing customer support.</li>
+      <li><strong>Anonymous User ID:</strong> The Application generates a random, non-personally-identifiable UUID (<strong>User ID</strong>) stored in the iOS Keychain on your device and attached as Apple StoreKit 2's <code>appAccountToken</code> for subscription verification and customer-support billing lookup. You may optionally view, copy, or include it together with basic device diagnostics (app version, plan status, iOS version, language, and region) when emailing customer support.</li>
     </ul>
 
     <h2>4. Technical Diagnostics, Subscriptions &amp; Advertising</h2>
