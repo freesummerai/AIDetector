@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Support &amp; Help Center — Realens (AI Image Detector) for Android</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F6F7F9;
+      --surface: #FFFFFF;
+      --surface-alt: #ECEFF4;
+      --border: #D9DFE8;
+      --text-primary: #11141A;
+      --text-body: #2C3340;
+      --text-muted: #5E6778;
+      --accent: #0B6BCB;
+      --accent-strong: #08529E;
+      --badge-bg: #E6F0FA;
+      --btn-text: #FFFFFF;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0D11;
+        --surface: #141820;
+        --surface-alt: #1C222D;
+        --border: #262E3D;
+        --text-primary: #F3F5F8;
+        --text-body: #D1D6E0;
+        --text-muted: #8E97A8;
+        --accent: #5EA8FF;
+        --accent-strong: #87BEFF;
+        --badge-bg: #17263B;
+        --btn-text: #08111F;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); color: var(--text-primary); -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text-body);
+      font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.68;
+    }
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 18px 64px;
+    }
+    header {
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 4px 11px;
+      margin-bottom: 12px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      margin: 0 0 10px;
+      color: var(--text-primary);
+      font-size: clamp(26px, 5.5vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+    .meta {
+      margin: 4px 0 0;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+    section {
+      margin: 28px 0;
+      scroll-margin-top: 24px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--text-primary);
+      font-size: 19px;
+      line-height: 1.32;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      margin: 0 0 8px;
+      color: var(--text-primary);
+      font-size: 16px;
+      line-height: 1.35;
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 12px; padding-left: 20px; }
+    li { margin: 6px 0; }
+    strong { color: var(--text-primary); font-weight: 600; }
+    code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 13px;
+      color: var(--text-primary);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      overflow-wrap: anywhere;
+    }
+    a:hover { color: var(--accent-strong); }
+    .card {
+      padding: 18px 20px;
+      margin: 14px 0;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .card p:last-child, .card ul:last-child, .card ol:last-child { margin-bottom: 0; }
+    .cta-pill {
+      display: inline-block;
+      margin: 8px 0 12px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--btn-text);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .cta-pill:hover {
+      background: var(--accent-strong);
+      color: var(--btn-text);
+    }
+    .doc-grid {
+      display: grid;
+      gap: 10px;
+      padding: 0;
+      margin: 14px 0 0;
+      list-style: none;
+    }
+    .doc-grid a {
+      display: block;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+    }
+    .doc-title {
+      display: block;
+      color: var(--text-primary);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .doc-desc {
+      display: block;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 600px) {
+      body { font-size: 14.5px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="eyebrow">Realens &middot; Android Support Center</div>
+      <h1>Realens Support</h1>
+      <p class="meta">Updated: December 24, 2026 &middot; Application: <strong>AI Image Detector - Realens</strong> (<code>com.kavevo.aidetector</code>)</p>
+    </header>
+
+    <section id="intro">
+      <p>
+        <strong>AI Image Detector - Realens</strong> for Android helps you inspect local photos (via the Android system
+        Photo Picker without broad gallery permissions) or direct HTTP/HTTPS image links to estimate AI-generation
+        visual signals, inspect details with a 2.4&times; optical magnifier loupe, keep private scan history on your
+        device, and export EXIF-stripped 1080&times;1350 screening report cards.
+      </p>
+    </section>
+
+    <section id="contact-support">
+      <h2>1. Contact Customer Support &amp; Find Your User ID</h2>
+      <div class="card">
+        <p>
+          Need help with a scan, subscription entitlement, or privacy question? Email our team directly at:
+        </p>
+        <a class="cta-pill" href="mailto:free.summer.dev@gmail.com?subject=Realens%20Android%20Support%20(com.kavevo.aidetector)">free.summer.dev@gmail.com</a>
+        <p><strong>How to include your anonymous User ID for faster help:</strong></p>
+        <ol>
+          <li>Open <strong>Realens</strong> on your Android phone or tablet and go to the <strong>Settings</strong> tab.</li>
+          <li>Tap <strong>Contact Us</strong> to compose an email pre-filled with your anonymous <strong>User ID</strong>, app version (<code>2.0.0</code>), Android OS version, and plan status (or tap <em>Copy Diagnostic Info</em> if no email app is configured).</li>
+          <li>Alternatively, open <strong>Settings &rarr; About Realens</strong> and tap <strong>User ID</strong> to copy the UUID to your clipboard. For billing questions, please also include your Google Play Order ID (<code>GPA.xxxx-xxxx-xxxx-xxxxx</code>).</li>
+        </ol>
+        <p class="meta">Typical response time: 1&ndash;2 business days.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>2. Frequently Asked Questions (FAQ)</h2>
+
+      <article class="card">
+        <h3>1. How do I manage or cancel my Google Play subscription, or request a refund?</h3>
+        <p>
+          All <strong>Realens Pro</strong> subscriptions (Weekly <code>ai_detector_pro_weekly_20260629</code> and Annual
+          <code>ai_detector_pro_annually_20260603</code>) are billed and managed directly through Google Play:
+        </p>
+        <ul>
+          <li><strong>Manage or Cancel:</strong> Open <strong>Settings &rarr; Manage Subscription</strong> inside Realens, or open the <strong>Google Play Store app &rarr; Profile icon &rarr; Payments &amp; subscriptions &rarr; Subscriptions &rarr; AI Image Detector - Realens</strong> and cancel before the end of your current billing period. Uninstalling the app does not cancel an active Google Play subscription.</li>
+          <li><strong>Refunds:</strong> Submit a refund request via <a href="https://play.google.com/store/account/orderhistory" target="_blank" rel="noopener noreferrer">Google Play Order History</a> under Google Play's refund rules, or email <a href="mailto:free.summer.dev@gmail.com">free.summer.dev@gmail.com</a> with your <code>GPA.</code> Order ID.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>2. How do I restore Realens Pro on a new or reinstalled Android device?</h3>
+        <p>
+          Sign in to the Google Play Store app using the exact same <strong>Google Account</strong> used for your
+          original purchase, launch Realens, and tap <strong>Settings &rarr; Restore</strong> (or tap
+          <strong>Restore</strong> on the Realens Pro upgrade sheet) to resynchronize your active Google Play
+          subscription.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>3. How do I withdraw or re-enable Cloud AI Analysis consent?</h3>
+        <p>
+          Before transmitting your first image, Realens asks for your explicit one-time consent to send the selected
+          image over encrypted HTTPS for real-time AI signal screening. You can toggle this permission off or back on at
+          any time under <strong>Settings &rarr; Cloud AI Analysis</strong>. When turned off, no image uploads occur.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>4. How should I read the AI Signal Score? Is it definitive proof?</h3>
+        <p>
+          Realens displays a 0%&ndash;100% AI Signal Score grouped into three screening bands:
+          <strong>Low AI Signal</strong> (under 50%), <strong>Needs Review</strong> (50% to under 80%), and
+          <strong>High AI Signal</strong> (80% and above). Because heavy compression, cropping, filters, screen
+          recapture, or new generative techniques can affect automated visual detectors, every score is a
+          <strong>probabilistic screening aid for human review&mdash;not absolute forensic, provenance, or legal proof</strong>.
+          Always verify original source files and publication context independently.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>5. Are my photos stored on your servers, or does Realens access my full gallery?</h3>
+        <p>
+          <strong>No to both.</strong> Realens declares zero broad photo-gallery permissions and uses the Android system
+          Photo Picker so only the single photo you choose is readable. Uploaded payloads (up to 4 MiB) are held
+          <strong>transiently in server memory</strong> solely to query our third-party detection processor
+          (Sightengine <code>genai</code>) and are discarded immediately—never saved to cloud buckets, databases, or
+          logs, and never used to train AI models. Exported 1080&times;1350 share cards strip all EXIF location and
+          camera metadata.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>6. How do free daily checks, rewarded ads, and Realens Pro work?</h3>
+        <p>
+          Every user receives a daily free check allowance (resetting daily in UTC; failed or canceled scans do not
+          deduct quota) and can optionally watch a short rewarded video ad to unlock additional checks when available.
+          Subscribing to <strong>Realens Pro</strong> provides an ad-free detection experience across scan, report, and
+          history views.
+        </p>
+      </article>
+    </section>
+
+    <section id="delete-data">
+      <h2>3. Delete Local Data &amp; Request Data Deletion (No Login Required)</h2>
+      <div class="card">
+        <p>
+          Realens uses no user accounts, email sign-ups, or server-side image/history storage. You can clear your data
+          immediately on your device or submit an email deletion request without logging in:
+        </p>
+        <ul>
+          <li><strong>Instant In-App Reset:</strong> Open <strong>Settings &rarr; Reset Local Data &amp; ID</strong> inside Realens to immediately delete all local detection history, saved image snapshots, and cached preferences, and regenerate a brand-new anonymous <strong>User ID</strong>.</li>
+          <li><strong>Email / Web Deletion Request (After Uninstalling):</strong> Visit our standalone <a href="./delete-data.html">Data Deletion Request Page</a> or email <a href="mailto:free.summer.dev@gmail.com?subject=Realens%20Android%20Data%20Deletion%20Request%20(com.kavevo.aidetector)">free.summer.dev@gmail.com</a> with your optional User ID. Verified requests are processed within <strong>30 days</strong>.</li>
+          <li><strong>Separate Subscription Management:</strong> Resetting local data or submitting a deletion request does <strong>not</strong> cancel an active Google Play subscription. Cancel subscriptions separately in <strong>Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="legal-documents">
+      <h2>4. Legal &amp; Compliance Documents</h2>
+      <ul class="doc-grid">
+        <li>
+          <a href="./privacy-policy.html">
+            <span class="doc-title">Privacy Policy</span>
+            <span class="doc-desc">Transient in-memory Sightengine processing, zero server persistence, Google Play Billing, AdMob/UMP, and privacy rights.</span>
+          </a>
+        </li>
+        <li>
+          <a href="./terms-of-service.html">
+            <span class="doc-title">Terms of Service</span>
+            <span class="doc-desc">Google Play auto-renewing subscription terms, cancellation rules, acceptable use, and probabilistic AI screening disclaimer.</span>
+          </a>
+        </li>
+        <li>
+          <a href="./delete-data.html">
+            <span class="doc-title">Data Deletion Request (No Login Wall)</span>
+            <span class="doc-desc">Step-by-step instructions for instant in-app "Reset Local Data &amp; ID" and email data deletion requests.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <div class="footer-links">
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms-of-service.html">Terms of Service</a>
+        <a href="./support.html">Support</a>
+        <a href="./delete-data.html">Data Deletion</a>
+      </div>
+      <p>&copy; 2026 Team AI Image Detector &middot; Realens for Android (<code>com.kavevo.aidetector</code>)</p>
+    </footer>
+  </main>
+</body>
+</html>
